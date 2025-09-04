@@ -1,0 +1,37 @@
+id_produto,modelo,cor,tamanho,sku
+1,Camiseta Básica,Preto,P,CAM-Pr-P
+2,Camiseta Básica,Preto,M,CAM-Pr-M
+3,Camiseta Básica,Preto,G,CAM-Pr-G
+4,Camiseta Básica,Azul,P,CAM-Az-P
+5,Camiseta Básica,Azul,M,CAM-Az-M
+6,Camiseta Básica,Azul,G,CAM-Az-G
+7,Camiseta Básica,Vermelho,P,CAM-Ve-P
+8,Camiseta Básica,Vermelho,M,CAM-Ve-M
+9,Camiseta Básica,Vermelho,G,CAM-Ve-G
+10,Calça Jeans,Preto,P,CAL-Pr-P
+11,Calça Jeans,Preto,M,CAL-Pr-M
+12,Calça Jeans,Preto,G,CAL-Pr-G
+13,Calça Jeans,Azul,P,CAL-Az-P
+14,Calça Jeans,Azul,M,CAL-Az-M
+15,Calça Jeans,Azul,G,CAL-Az-G
+16,Calça Jeans,Vermelho,P,CAL-Ve-P
+17,Calça Jeans,Vermelho,M,CAL-Ve-M
+18,Calça Jeans,Vermelho,G,CAL-Ve-G
+19,Jaqueta,Preto,P,JAQ-Pr-P
+20,Jaqueta,Preto,M,JAQ-Pr-M
+21,Jaqueta,Preto,G,JAQ-Pr-G
+22,Jaqueta,Azul,P,JAQ-Az-P
+23,Jaqueta,Azul,M,JAQ-Az-M
+24,Jaqueta,Azul,G,JAQ-Az-G
+25,Jaqueta,Vermelho,P,JAQ-Ve-P
+26,Jaqueta,Vermelho,M,JAQ-Ve-M
+27,Jaqueta,Vermelho,G,JAQ-Ve-G
+28,Vestido,Preto,P,VES-Pr-P
+29,Vestido,Preto,M,VES-Pr-M
+30,Vestido,Preto,G,VES-Pr-G
+31,Vestido,Azul,P,VES-Az-P
+32,Vestido,Azul,M,VES-Az-M
+33,Vestido,Azul,G,VES-Az-G
+34,Vestido,Vermelho,P,VES-Ve-P
+35,Vestido,Vermelho,M,VES-Ve-M
+36,Vestido,Vermelho,G,VES-Ve-G

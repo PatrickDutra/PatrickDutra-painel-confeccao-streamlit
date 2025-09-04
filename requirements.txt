@@ -1,0 +1,12 @@
+altair
+matplotlib
+numpy
+pandas
+pandas as pd
+plotly
+psycopg2-binary
+pymysql
+python-dotenv
+sqlalchemy
+streamlit
+streamlit as st
